@@ -3,16 +3,219 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dissertation - Ákos Recse</title>
+    <title>Resource Orchestration in Distributed Cloud - Ákos Recse</title>
     <style>
-        body { font-family: system-ui, sans-serif; max-width: 600px; margin: 4rem auto; padding: 0 1rem; }
-        a { display: block; margin: 1rem 0; font-size: 1.1rem; }
+        :root {
+            --primary: #1a365d;
+            --accent: #2b6cb0;
+            --text: #2d3748;
+            --muted: #718096;
+            --bg: #f7fafc;
+            --card: #ffffff;
+            --border: #e2e8f0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.7;
+        }
+
+        .header {
+            background: var(--primary);
+            color: white;
+            padding: 3rem 1.5rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            max-width: 700px;
+            margin: 0 auto 0.5rem;
+        }
+
+        .header .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem;
+        }
+
+        .meta {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .meta .author {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .meta .affiliation {
+            color: var(--muted);
+            margin-top: 0.3rem;
+        }
+
+        .meta .details {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        .meta .details span {
+            display: block;
+            margin-top: 0.2rem;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section h2 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+            margin-bottom: 0.8rem;
+        }
+
+        .section p {
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        .downloads {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .downloads a {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 1.25rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            text-decoration: none;
+            color: var(--text);
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .downloads a:hover {
+            border-color: var(--accent);
+            box-shadow: 0 2px 8px rgba(43, 108, 176, 0.1);
+        }
+
+        .downloads .icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .downloads .label {
+            font-weight: 600;
+        }
+
+        .downloads .desc {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        .doi {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        .doi a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .doi a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 480px) {
+            .header h1 { font-size: 1.4rem; }
+            .container { padding: 1.5rem 1rem; }
+        }
     </style>
 </head>
 <body>
-    <h1>Dissertation Documents</h1>
-    <a href="dissertation.pdf">Dissertation (English)</a>
-    <a href="booklet.pdf">Booklet (English)</a>
-    <a href="booklet_hu.pdf">Booklet (Hungarian)</a>
+    <div class="header">
+        <h1>Resource Orchestration in Distributed Cloud</h1>
+        <div class="subtitle">Doctoral Dissertation</div>
+    </div>
+
+    <div class="container">
+        <div class="meta">
+            <div class="author">Ákos Recse</div>
+            <div class="affiliation">Eötvös Loránd University, Faculty of Informatics</div>
+            <div class="details">
+                <span>Doctoral School of Informatics - Information Systems Program</span>
+                <span>Supervisor: Győző Horváth, PhD | Industrial advisor: Róbert Szabó, PhD</span>
+                <span>Budapest, 2025</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Abstract</h2>
+            <p>
+                With the tightening requirements of 5G/6G applications, infrastructures must evolve from traditional centralized cloud models toward being more geographically distributed, adaptive, and latency-aware. This dissertation introduces new frameworks that support dynamic workload placement, capability aggregation, lifecycle management, and the selection of Network Service Descriptors. Key contributions include a heuristic placement framework for scalable orchestration, a runtime capability meta-model, probabilistic capability aggregation using Bloom filters, and novel approaches for vertical and horizontal Network Service Descriptor selection.
+            </p>
+            <p style="margin-top: 0.8rem;">
+                In the area of decentralized storage systems, the dissertation proposes the separation of encryption from erasure coding to reduce uplink traffic, and a proxy-based topology-aware architecture that optimizes data distribution paths while preserving redundancy and fault tolerance.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Downloads</h2>
+            <div class="downloads">
+                <a href="dissertation.pdf">
+                    <span class="icon">📄</span>
+                    <div>
+                        <div class="label">Dissertation</div>
+                        <div class="desc">Full doctoral dissertation (English)</div>
+                    </div>
+                </a>
+                <a href="booklet.pdf">
+                    <span class="icon">📋</span>
+                    <div>
+                        <div class="label">Booklet</div>
+                        <div class="desc">Summary booklet (English)</div>
+                    </div>
+                </a>
+                <a href="booklet_hu.pdf">
+                    <span class="icon">📋</span>
+                    <div>
+                        <div class="label">Tézisfüzet</div>
+                        <div class="desc">Összefoglaló füzet (magyar)</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="doi">
+            DOI: <a href="https://doi.org/10.15476/ELTE.2025.399">10.15476/ELTE.2025.399</a>
+        </div>
+    </div>
 </body>
 </html>
